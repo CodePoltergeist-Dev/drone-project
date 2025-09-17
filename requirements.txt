@@ -1,0 +1,28 @@
+# Essential packages for Enhanced Crowd Detection System
+# Core computer vision and machine learning
+opencv-python==4.11.0.86
+ultralytics==8.3.201
+torch>=2.0.0
+torchvision>=0.15.0
+
+# Data processing and analysis
+numpy>=1.21.0
+pandas>=2.0.0
+scikit-learn>=1.3.0
+
+# Image processing and visualization
+matplotlib>=3.5.0
+pillow>=10.0.0
+
+# Additional ML utilities
+scipy>=1.9.0
+tqdm>=4.66.0
+
+# System utilities
+requests>=2.25.0
+PyYAML>=6.0
+psutil>=5.9.0
+
+# Optional: For advanced features
+# seaborn>=0.12.0  # Enhanced visualization
+# polars>=0.20.0   # Fast data processing alternative to pandas
